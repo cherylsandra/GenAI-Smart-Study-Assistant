@@ -1,14 +1,14 @@
 import streamlit as st
 from google import genai
 
-from modules.prompt_engineering import (
+from prompt_engineering import (
     zero_shot_prompt,
     few_shot_prompt,
     role_based_prompt,
     structured_prompt
 )
 
-from modules.document_chat import (
+from document_chat import (
     extract_pdf_text,
     split_text,
     create_vector_database,
@@ -16,7 +16,7 @@ from modules.document_chat import (
     prepare_document_context
 )
 
-from modules.agent import StudyAssistantAgent
+from agent import StudyAssistantAgent
 
 
 # ==========================================
