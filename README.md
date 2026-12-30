@@ -35,15 +35,20 @@ The application integrates Google's Gemini API with multiple AI techniques to pr
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| Python | Core development |
-| Streamlit | User interface |
-| Google Gemini API | AI response generation |
-| Sentence Transformers | Text embeddings |
-| FAISS | Vector search |
-| PyPDF | PDF extraction |
-| NumPy | Numerical operations |
+GenAI-Smart-Study-Assistant/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── architecture.md
+├── .gitignore
+│
+└── modules/
+    ├── __init__.py
+    ├── prompt_engineering.py
+    ├── document_chat.py
+    ├── tools.py
+    └── agent.py
 
 ## 🏗️ System Architecture
 
