@@ -1,7 +1,7 @@
 import json
 from google import genai
 
-from modules.tools import (
+from tools import (
     calculate,
     summarize_text,
     analyze_text,
